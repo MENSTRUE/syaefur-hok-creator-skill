@@ -73,3 +73,31 @@ Setiap `HOK BATCH 7` hasilkan:
 ## Alur pengganti jika 20 menit tersisa
 
 Pilih 1 ide evergreen → tulis naskah 80–120 kata → VO 30–45 detik → background gameplay milik sendiri → maskot diam + dua ekspresi → tiga sound aman → caption → export → upload. Jangan memaksakan animasi frame-by-frame saat mepet.
+
+
+---
+
+## UPDATE STRATEGI DUAL-ENGINE 100 HARI (30 DES 2026)
+
+Database lengkap & kalender 100 hari (30 Des 2026 – 8 Apr 2027) tersimpan di:
+- `D:\content\00_CONTROL_CENTER\PLAN_100_HARI_SYAEFUR.md`
+- `D:\content\00_CONTROL_CENTER\CALENDAR\SYAEFUR_100_DAY_CONTENT_MASTER.xlsx` (5 sheet: Dashboard KPI, Jadwal Harian Kerja vs Konten, Kalender 100 Hari, Database 42 Item + 18 Hero Inti, Bank Asset & Upgrade V3).
+
+### 1. Sistem Dual-Engine (Anti-Konten Sampah)
+- **Mesin 1 — Duit Utama (Event HOK Studio & Review Rilis Resmi):**
+  - Pantau **YouTube Resmi `@HonorofKings` & `@HonorofKingsIndonesia`**, **HOK Studio Events & Media Center**, dan jadwal rilis resmi (termasuk preview CN/Test Server resmi).
+  - Satu misi event HOK Studio dapat diisi **3–5 video berbeda** (data views digabung untuk perhitungan reward).
+- **Mesin 2 — Views, 100+ Subs Organik, & Portofolio Editing:**
+  - **Seri Sejarah Three Kingdoms (Samkok) × Hero HOK:** Pakai cuplikan **Trailer 3D CGI Resmi HOK** (Lu Bu, Guan Yu, Zhuge Liang, Sima Yi, Cao Cao, Diaochan, Zhao Yun, Sun Ce) dihubungkan ke skill hero di game.
+  - **Clipper Transformatif Resmi HOK:** Potong momen terbaik Trailer CG / Skin Showcase 60fps / Highlight Esports KIC dengan komentar SYAEFUR + subtitle 1-per-1 + zoom punch + green-screen meme.
+  - **Seri Bedah Tuntas Item HOK (42+ Item Inti):** Physical, Magic, Defense, Movement, Jungle, Roaming — 1 video = 1 item / counter praktis.
+  - **Gameplay Rank Asli (Menang/Kalah Lucu):** Menang/Quadra/Penta jadi hype; kalah/MVP kena *dark system* jadi komedi relatable.
+- **Aturan Visual Mutlak:** **Hindari slideshow gambar diam 2D.** Gunakan footage 3D bergerak kualitas di atas rata-rata.
+
+### 2. Kadensi Aman Algoritma & Keseimbangan Kerja Utama
+- **JANGAN upload 10–20 video/hari pada 1 akun** — memicu *spam throttle* (0–200 views) dan menurunkan kualitas editan.
+- **Pola Emas ("Batch 5, Tayang 2–3/Hari × 3 Platform"):**
+  - **Jam Kerja/Project Utama (`08.00–17.00 WIB`):** Fokus penuh tanpa gangguan.
+  - **Slot Kreator (`18.30–19.15 WIB`, cukup 30–45 menit/hari):** Main 1–2 match HOK sambil record + rekam 3–5 blok VO pendek → upload ke Drive.
+  - **Tayang Cross-Post (TikTok + YT Shorts + FB Page `Syaefur`):** 2–3 video/hari (`11.30`, `17.30`, `20.30 WIB`) = **6–9 postingan/hari lintas platform**.
+  - **Target:** Tembus **>100 subs YT & >100 followers FB Page organik dalam Hari 14–25** agar 3 platform *Linked* ke HOK Studio (3× lipat views gabungan), lalu kejar **1.000–5.000+ subs di Hari ke-100**.

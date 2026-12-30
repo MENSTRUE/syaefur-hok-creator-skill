@@ -73,3 +73,32 @@ Jika raw tak tersedia, kolom `source IN/OUT` berisi `SHOT NEEDED`, bukan angka y
 - Text-Based Editing: https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/overview-of-text-based-editing.html
 - Auto Reframe: https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/auto-reframe-overview.html
 - Export settings: https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/overview-of-export-settings.html
+
+
+---
+
+## UPDATE TERVERIFIKASI V2/V3 — LAYER MAP 9:16 SHORTS & INTEGRASI PREMIERE MCP
+
+Untuk eksekusi otomatis via **Adobe Premiere Pro 2021 + MCP Bridge (`1.3.0`)**, baca panduan teknis lengkap di `references/premiere_mcp_playbook.md`.
+
+### Layer Map 9:16 Terverifikasi (6 Video × 4 Audio)
+
+```text
+V6  Subtitle sinkron zona aman HP (y=1490-1540; V3: muncul 1-per-1 / word-by-word pop)
+V5  Panah Merah Presisi + Pill Label (diukur lewat grid 10x10) / Frame Polaroid Meme
+V4  Top Badge Urgent / Kartu Info Event-Item / Meme Cutaway (360p atau green-screen colorkey)
+V3  Maskot setengah badan (Scale 80% Basic 3D Swivel tengah; Scale 30% pojok kanan bawah saat UI)
+V2  Grid Vacuum Transparan Tengah (gradasi grid hanya di atas y<500 & bawah y>1380)
+V1  Footage bergerak 3D (Gameplay 60/120fps, Skin Showcase 60fps, atau CG 3D resmi HOK)
+---
+A4  SFX Whoosh (nol leading silence, -5 dB)
+A3  BGM CC BY 4.0 (-14,5 dB, duck ke -26 dB saat meme bersuara, fade-out 1,5s akhir)
+A2  SFX Impact / Pop / Bell (-4 dB, sudah di-trim leading silence)
+A1  VO SYAEFUR & Bank Suara hasil EQ Broadcast Anti-Ngebas (-13 dB mean) + Audio Meme Punchline
+```
+
+### Checklist Kritis Premiere MCP
+- **Taruh seluruh klip `V1`–`V6` LEBIH DULU, baru taruh track `A1`!** (Mencegah `linkAudio: false` pada video menimpa VO di `A1`.)
+- **Gunakan `Basic 3D > Swivel` untuk animasi maskot muter samping** (`-90° → +8° → 0° → +90°`); dilarang memutar maskot 2D 360° pada sumbu Z.
+- **Hindari slideshow gambar diam 2D:** gunakan footage bergerak 3D berkualitas tinggi + Zoom Punch (`100% → 112% → 100%`) pada momen kill/punchline.
+- **Verifikasi `list_sequence_tracks` pada `A1`** sebelum export dan **dengarkan langsung MP4 hasil export** + cek frame kunci sebelum dirilis.

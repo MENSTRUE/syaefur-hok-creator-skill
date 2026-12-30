@@ -1,55 +1,51 @@
-# SYAEFUR HOK Creator Studio (v1.0)
+# SYAEFUR HOK Creator Studio (v2.0)
 
-Paket instruksi / skill kreatif untuk konten HOK dengan voice khas Tegal **enyong**. Target konsisten **1 day 1 content** dengan sistem long-first dan repurposing, plus jalur NEWS singkat bila mendesak.
+Paket skill & playbook produksi konten Honor of Kings (HOK) terverifikasi untuk **SYAEFUR / syaefur.** dengan gaya Tegal **enyong**, sistem **Dual-Engine 100 Hari**, dan eksekusi langsung **Adobe Premiere Pro 2021 MCP + FFmpeg + Google Drive**.
 
-## Isi paket
+## Apa yang Baru di v2.0 (Terverifikasi Produksi Live)
 
-- `SKILL.md`: pusat instruksi skill dan alur keputusan.
-- `references/`: panduan mendalam soal identitas, riset HOK, gameplay, editing, suara, analytics dan 30 hari ide.
-- `templates/`: lembar produksi dan checklist berulang.
-- `examples/`: contoh naskah evergreen panjang + short, template berita yang tidak mengarang fakta.
-- `scripts/`: PowerShell bantu audit library aset dan membuat folder episode baru; **tidak menghapus atau memindahkan sumber**.
-- `COPY_PASTE_INSTRUCTIONS.md`: prompt utama yang tetap berfungsi walau platform tak mendukung folder skill.
+- **Premiere Pro 2021 MCP Playbook (`references/premiere_mcp_playbook.md`):** Solusi penuh aturan `V1`-dulu-baru-`A1` (anti-VO terhapus), preset 9:16 30fps, keyframe still-image `3599.9667`, animasi maskot muter samping **`Basic 3D > Swivel`**, cache-busting PNG, panah merah presisi berbasis grid `10×10`, dan auto-export H.264 AME 2021 + verifikasi audio/frame.
+- **Standar Audio Clarity EQ (Anti-Ngebas):** Rantai `ffmpeg` otomatis (`highpass 130 Hz`, potong *mud* `230 Hz`, angkat kejernihan `3,2 kHz`, target `-13 dB`) untuk semua VO & bank suara.
+- **Standar Visual V2 & Roadmap V3:** Grid vacuum transparan tengah, panah merah klik presisi, maskot pojok kanan bawah saat tutorial UI, **larangan slideshow gambar diam 2D** (fokus footage 3D bergerak: Gameplay 60/120fps, Skin Showcase, & Trailer CG 3D resmi HOK), plus upgrade V3 (**Subtitle muncul 1-per-1**, **Meme Green-Screen `colorkey`**, **Zoom Punch**).
+- **Strategi Dual-Engine 100 Hari:** Mesin 1 (Event HOK Studio & review rilis YouTube Official HOK) + Mesin 2 (Sejarah Three Kingdoms × Hero HOK, Seri Tuntas 42+ Item, Gameplay Menang/Kalah) dengan jadwal aman kerja (30–45 menit/hari, batch 3–5 video, tayang 2–3/hari × 3 platform).
+- **Inventaris Aset & Kepatuhan HOK Studio Riil:** Path aset terverifikasi di `D:\content`, audit leading-silence SFX, kredit CC BY 4.0, aturan bebas kartun TV berhak cipta, serta panduan binding >100 subs YouTube/FB Page.
 
-## Cara pakai dengan ChatGPT
+## Struktur Paket
 
-1. Simpan ZIP dan ekstrak. Untuk chat dengan konteks file, unggah `SKILL.md` atau ZIP ini dan katakan: **"Pakai SYAEFUR HOK Creator Studio. HOK GAS HARI INI."**
-2. Jika fitur proyek/konfigurasi instruksi khusus tersedia, tempel `COPY_PASTE_INSTRUCTIONS.md` sebagai instruksi; sertakan referensi bila platform mendukung. **Tidak ada instalasi otomatis** hanya karena ZIP diunduh.
-3. Saat sudah ada raw video, file audio, sheet analytics atau bukti event, kirim file itu dan minta `HOK RAW` / `HOK NEWS`.
-4. Untuk sesi baru ketika skill belum terpasang, sertakan lagi SKILL.md / prompt atau minta agar identitas produksi dipakai sesuai preferensi yang telah diketahui.
+- `SKILL.md` — Master instruction v2.0 (alur 3 tahap, mode otomatis, Dual-Engine, QA pre-publish).
+- `references/premiere_mcp_playbook.md` — Panduan engineering Adobe Premiere Pro 2021 MCP & EQ audio.
+- `references/premiere_workflow.md` — Struktur layer 9:16 V1–V6 / A1–A4 & workflow editing.
+- `references/sounds_mascot_and_rights.md` — Inventaris aset lokal terverifikasi, audit SFX, BGM CC BY 4.0, & aturan meme aman.
+- `references/content_pillars_and_calendar.md` — Dual-Engine 100 Hari, pola Batch 5, seri Three Kingdoms & Item tuntas.
+- `references/research_and_hok_studio.md` — Hierarki sumber resmi, syarat binding >100 subs, & checklist upload 3 platform.
+- `references/brand_bible.md`, `references/gameplay_analysis.md`, `references/growth_and_analytics.md`.
+- `templates/`, `examples/`, `scripts/`, dan `COPY_PASTE_INSTRUCTIONS.md`.
 
-## Contoh perintah
+## Contoh Perintah Cepat
 
 ```text
-HOK GAS HARI INI. Pilih ide paling layak, minim effort. Bikin naskah yang bisa langsung enyong rekam dan editing Premiere lengkap. Jangan ngarang berita.
+HOK GAS HARI INI — cek event paling mepet, susun blueprint + script dubbing 4-5 file pendek.
 ```
 
 ```text
-HOK LONG: 5 kebiasaan yang bikin kalah objektif walau unggul kill. 7 menit. Output full VO verbatim + Premiere cue sheet + 5 Shorts.
+HOK RAW: Bedah gameplay dari Drive, temukan timestamp Quadra/Penta/MVP, buatkan script dubbing + rencana edit V3.
 ```
 
 ```text
-HOK RAW: Ini gameplay dan VO enyong. Audit isi dan buatin daftar timestamp cut, musik/SFX, subtitle, mascot expressions, dan urutan editing Premiere.
+HOK MCP BUILD: Proses EQ suara, buat grafis V2/V3, rakit di Premiere Pro MCP, export MP4, verifikasi audio & frame, plus paket upload 3 platform.
 ```
 
-## Windows — audit aset dari D:\content
+```text
+HOK 3K LORE: Lu Bu — buat script sejarah Three Kingdoms x skill HOK pakai cuplikan Trailer CG 3D resmi (tanpa slideshow gambar diam).
+```
 
-Di PowerShell, jalankan dari folder ekstrak ZIP:
+## Skrip Utilitas Windows (`D:\content`)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\audit_assets.ps1 -SourceRoot "D:\content"
+powershell -ExecutionPolicy Bypass -File .\scripts\new_episode.ps1 -Title "Xuance Gameplay" -OutputRoot "D:\content\04_WEEKLY_PRODUCTION"
 ```
 
-Hasil: `asset_manifest.csv` di folder `reports` **di folder skill**. Script hanya membaca info file dan menulis manifest. Upload manifest ini ke ChatGPT supaya pemilihan file **berdasar bukti**, bukan dugaan dari screenshot.
+## Catatan Kepatuhan
 
-Buat episode baru tanpa menyentuh aset:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\new_episode.ps1 -Title "Macro Objektif" -OutputRoot "D:\content\productions"
-```
-
-## Catatan jujur
-
-Paket ini adalah panduan produksi dan skrip otomasi ringan; **bukan** plugin Premiere, bukan sistem auto-download musik, bukan akses otomatis ke drive pengguna, bukan sistem auto-upload ke HOK Studio. Operasi langsung pada video/proyek Premiere hanya mungkin ketika file dan tool yang relevan tersedia.
-
-Aturan HOK Studio, patch, hero, kebijakan hak cipta platform dan software dapat berubah. Skill selalu menginstruksikan pengecekan sumber terbaru sebelum klaim tentang update, reward, atau submission.
+Aturan HOK Studio, syarat subscriber binding, patch, dan kebijakan hak cipta platform dapat berubah sewaktu-waktu. Selalu verifikasi sumber resmi saat produksi, cantumkan kredit CC BY 4.0 untuk musik, dan hindari akun fake maupun potongan kartun TV berhak cipta ketat.

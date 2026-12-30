@@ -51,3 +51,30 @@ Pada Juni 2026 Level Infinite menyatakan skema penilaian insentif HOK Studio ber
 ## Prinsip kepatuhan
 
 Jangan mengklaim menjadi perwakilan resmi HOK atau punya hubungan sponsor bila belum benar. Patuhi penggunaan logo/gameplay/musik dan ketentuan kampanye. Jaga informasi akun/pembayaran tetap privat; jika pengguna unggah screenshot, abaikan data yang tidak diperlukan untuk tugas konten.
+
+
+---
+
+## TEMUAN VERIFIKASI LIVE HOK STUDIO & SYARAT PLATFORM (30 DES 2026)
+
+### 1. Status Channel Binding & Syarat >100 Subscribers
+- **TikTok (`@syaefur.`):** ✅ **Linked** di CreatorHub — langsung bisa dipakai *submit* seluruh event aktif HOK Studio.
+- **YouTube (`Syaefur`) & Facebook Page (`Syaefur`):** Saat proses *Click to link*, CreatorHub menampilkan syarat resmi:
+  > *"Unfortunately, only content creators with over 100 subscribers are eligible to register CreatorHub."*
+- **Aturan Facebook Binding (`Edit requested access`):**
+  - Wajib memakai **Facebook Public Page** (bukan profil pribadi `profile.php`).
+  - Saat popup izin Facebook muncul dari HOK Studio, nyalakan toggle biru **HANYA untuk 1 Page yang sama (`Syaefur`)** pada bagian *Read content posted on the Page* DAN *Show a list of the Pages you manage*.
+- **Larangan Mutlak Akun Fake:** Dilarang membuat akun fake/bot follower untuk menembus 100 subs — melanggar ketentuan platform dan berisiko *shadowban* atau pembatalan hadiah HOK Studio. Gunakan *cross-post* organik dari setiap video TikTok ke YT Shorts & FB Page.
+
+### 2. Checklist Teknis Upload 3 Platform (Anti-Ditolak)
+- **YouTube Shorts:**
+  - Judul (**Tajuk**) wajib **≤100 karakter** (masukkan `Honor of Kings` / `#HOK`).
+  - Wajib atur **Kategori: Permainan (Gaming)** → **Judul Game: `Honor of Kings`**, Keterlihatan: **`Awam / Public`**.
+- **Facebook Reels (Page `Syaefur`):**
+  - Audiens wajib **`Public`** (JANGAN `Friends`!).
+  - Tunggu status copyright Meta menjadi **`Your reel is safe to publish!`** sebelum klik *Post*.
+  - Sertakan `"Honor of Kings"` atau `"HOK"` + hashtag wajib event.
+- **TikTok Studio (`@syaefur.`):**
+  - Sertakan `"Honor of Kings"` / `"HOK"` + minimal 3 hashtag wajib misi + pilih Cover di frame hook terbaik (detik `00:02` atau file cover 9:16 custom).
+  - Saat *submit* URL di HOK Studio, gunakan URL bersih (hapus parameter `?si=...` jika ada) dan hapus kotak `URL2` kosong dengan tombol `-` agar tidak kena error `Required`.
+- **Kredit Musik Wajib:** Cantumkan atribusi **CC BY 4.0** (Scott Buckley / Kevin MacLeod) di deskripsi setiap platform.
