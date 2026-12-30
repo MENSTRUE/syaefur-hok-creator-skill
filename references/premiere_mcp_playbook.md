@@ -36,8 +36,8 @@ Panduan teknis teruji langsung pada **Windows + Adobe Premiere Pro 2021 (`15.2.0
      - Masuk: `0.00s (-90°)` → `0.24s (+8°)` → `0.38s (0°)`.
      - Keluar: `dur - 0.25s (0°)` → `dur - 0.02s (+90°)`.
    - **Jangan panggil `set_keyframe_interpolation`** pada Premiere 2021 (akan melempar `Invalid parameter` dan mereset nilai keyframe menjadi `0`). Simulasikan *ease-out* / *overshoot* dengan 3–5 keyframe bertahap.
-7. **Media Cache Busting untuk PNG yang Diperbarui:**
-   - Jika menimpa file PNG yang sudah terimpor di Premiere, Premiere 2021 sering merender cache lama. Selalu simpan revisi grafis dengan **nama file baru** (mis. `00_vacuum_grid_v2.png`) lalu impor & ganti di timeline.
+7. **Media Cache Busting untuk PNG & `.mov` Subtitle yang Diperbarui:**
+   - Jika menimpa file PNG atau `.mov` overlay yang sudah terimpor di Premiere, Premiere 2021 sering merender cache lama. Selalu simpan revisi grafis/subtitle dengan **nama file baru** (mis. `00_vacuum_grid_v2.png`, `subtitles_v3_sync_v2.mov`) lalu impor & overwrite di timeline.
 8. **Kalibrasi Audio dB:**
    - `Volume > Level` menggunakan skala linear `10^((dB - 15) / 20)` (`0.17783 = 0 dB`). Gunakan `adjust_audio_levels` dan `add_audio_keyframes` yang menangani konversi otomatis.
    - Jangan gunakan `move_clip_to_track` pada klip audio di Premiere 2021 (bug `placed.move is not a function` meninggalkan klip duplikat).
@@ -63,8 +63,23 @@ volume=+3.0dB,
 alimiter=limit=0.90:attack=2:release=30
 ```
 
-- **Target hasil:** `mean_volume` sekitar **`-12,5` s.d. `-14,0 dB`**, `max_volume` **`-3,0 dB`** per klip (jernih, lantang, bebas pecah).
-- **Level mix di Premiere:** VO (`A1`) `0 dB` | BGM (`A3`) `-14,5 dB` (duck ke `-26 dB` saat meme bersuara, fade-out 1,5s di akhir) | SFX Whoosh (`A4`) `-5 dB` | SFX Impact/Pop/Bell (`A2`) `-4 dB`.
+- **Target hasil V2 (Energi Tinggi):** `mean_volume` sekitar **`-12,5` s.d. `-14,0 dB`**, `max_volume` **`-3,0 dB`** per klip.
+- **Standar V3 — Gentle Vocal Leveling (Meredam Teriakan Keras Biar Halus & Hangat):**
+  Jika VO memiliki bagian nada tinggi/teriakan yang terlalu keras, gunakan rantai leveling lembut berikut agar suara rata, hangat, dan tidak menusuk telinga:
+  ```text
+  silenceremove=start_periods=1:start_duration=0.04:start_threshold=-34dB:stop_periods=-1:stop_duration=0.16:stop_threshold=-34dB,
+  areverse,silenceremove=start_periods=1:start_duration=0.04:start_threshold=-34dB,areverse,
+  atempo=1.10,
+  afftdn=nf=-24,
+  highpass=f=125,
+  equalizer=f=230:t=q:w=1.2:g=-4.0,
+  equalizer=f=2800:t=q:w=1.2:g=2.4,
+  equalizer=f=5500:t=q:w=1.0:g=-1.8,
+  acompressor=threshold=-20dB:ratio=3.5:attack=4:release=80:makeup=1,
+  dynaudnorm=f=150:g=11:p=0.72:m=6,
+  alimiter=limit=0.70:attack=2:release=40
+  ```
+  - **Target mix V3:** VO (`A1`) `0 dB` (`mean -18 dB`, `max -3 dB`) | BGM (`A3`) **`-21 dB`** (+ fade-out 1,5s akhir) | SFX Whoosh (`A4`) **`-9 dB`** | SFX Impact/Pop/Bell (`A2`) **`-7 dB`** | Meme cutaway (`A1` gap) **`-5 dB`**. Hasil gabungan MP4: `mean -18,3 dB`, `max -1,5 dB` (nol clipping, nyaman didengar).
 
 ---
 
@@ -76,8 +91,10 @@ alimiter=limit=0.90:attack=2:release=30
   - `V3`: Maskot setengah badan — **`Scale 80%`** di tengah dengan `Basic 3D Swivel` pada Opening/Twist/Closing; perkecil ke **`Scale 30%`** di pojok kanan bawah (`{x: 885, y: 1280}`) saat tutorial UI agar tidak menutup tombol.
   - `V4`: Top Badge Urgent, Kartu Info/Statistik Item-Hero, atau Meme Cutaway (polaroid frame untuk klip 360p; `ffmpeg colorkey` transparan untuk meme green-screen).
   - `V5`: **Panah Merah Presisi + Pill Label (`KLIK EVENT!`, `PILIH INI!`, `KLIK TUKAR!`)** — **WAJIB** ukur koordinat tombol dulu memakai frame grid `10×10` (`drawgrid=w=108:h=192`) agar ujung panah tepat ke tombol, bukan lingkaran meleset!
-  - `V6`: **Subtitle Sinkron Zona Aman HP (`y=1490–1540`)** — standar V3 menggunakan **Subtitle Muncul 1-per-1 (*Word-by-Word Pop Highlight*)** di mana kata aktif menyala kuning/merah!
-- **Zoom Punch V3:** Hentakan `Scale 100% → 112% → 100%` (4–6 frame) tepat pada banner *Double/Triple/Quadra/Penta Kill* atau punchline meme.
+  - `V6`: **Subtitle Kinetik 30fps Zero-Delay Zona Aman HP (`y=1340–1720`)** — standar V3 **WAJIB** menggunakan video RGBA transparan 30fps (`-c:v png`, mis. `subtitles_v3_sync_v2.mov`):
+    - **Animasi Anti-Kaku:** *Elastic pop-in*, *spring bounce* pada kata aktif (`scale 0.92 → 1.28 → 1.14`), rotasi dinamis bergantian **`±3,4°`**, dan pill warna kontras menyala **1-per-1 kata**.
+    - **Aturan Anti-Delay (WAJIB!):** JANGAN pernah mengira-ngira batas kalimat secara manual! Jalankan deteksi jeda audio resolusi **50ms** pada seluruh WAV bersih + audit dengar potongan audio per segmen (`5–10s`) untuk mengunci timestamp tepat setiap frasa, lalu beri **lead-in `-0,04s`** (1 frame lebih awal dari onset suara) agar tulisan terasa 100% instan!
+- **Zoom Punch V3 & Pre-Cut 30fps:** Untuk rekaman HP 100–120fps VFR berukuran gigabyte (`>1 GB`), **pre-cut dulu** menjadi klip 30fps `1080×1920` H.264 ringan (`clip_01..04.mp4`) lengkap dengan Zoom Punch (`100% → 112% → 100%`) dan blurred vertical background untuk papan skor sebelum masuk Premiere agar timeline & export super mulus.
 
 ---
 
