@@ -1,8 +1,13 @@
-# SYAEFUR HOK Creator Studio (v2.1)
+# SYAEFUR HOK & 3D Game Dev Creator Studio (v2.2)
 
-Paket skill & playbook produksi konten Honor of Kings (HOK) terverifikasi untuk **SYAEFUR / syaefur.** dengan gaya Tegal **enyong**, sistem **Dual-Engine 100 Hari**, **Auto-Pitch Ide Gila / Meme Parodi Hero**, **SOP Riset HOK China (`王者荣耀`) & Advance Server (`体验服`)**, serta eksekusi langsung **Adobe Premiere Pro 2021 MCP (V3) + FFmpeg + Google Drive**.
+Paket skill & playbook produksi konten **Triple-Engine** terverifikasi untuk **SYAEFUR / syaefur.** dengan gaya Tegal **enyong**: (1) **HOK Studio & Riset HOK China (`王者荣耀`) / Advance Server (`体验服`)**, (2) **Ide Gila Parodi Meme Hero HOK & Three Kingdoms CG 3D**, serta (3) **Animasi 3D Asli (Blender 4.4 Headless / Roblox Studio R15) & Devlog Game Mecha Orisinal `JUNKYARD HEROES / Planet Rakes` (`D:\junkyard`)** — dieksekusi langsung lewat **Adobe Premiere Pro 2021 MCP (V3) + FFmpeg + Google Drive**.
 
-## Apa yang Baru di v2.1 (Terverifikasi Produksi V3)
+## Apa yang Baru di v2.2 (Triple-Engine Brand Value Booster)
+
+- **Modul Animasi 3D Roblox, Blender 4.4 & Devlog `JUNKYARD HEROES` (`references/roblox_3d_and_junkyard_devlog.md`):**
+  - Peta lengkap aset 3D asli di `D:\junkyard` (read-only): **Gattai-5 `Salvage Rex` v9 (32,55m, 499 part)** + 5 starter Dino-Mecha (`ST01 Fire-Allo`, `ST02 Tow-Raptor`, `ST03 Patrol-Dilopho`, `ST04 Med-Para`, `ST05 Cargo-Iguano`), file `.blend` halus, video 3D transformasi, & FBX Rig R15 Roblox.
+  - Pipeline **Blender 4.4 Headless CLI** (render kamera low-angle/orbit 9:16 1080×1920 30fps, lampu amber `#FFB73D`) → finishing **Premiere Pro MCP V3**.
+  - **12 Seri Konten Devlog Siap Viral** (termasuk crossover *"Abis kena dark system HOK, mending bikin game robot sendiri di Roblox!"* & *Community Co-Creation* penamaan skill) untuk mendongkrak subscriber organik, portofolio, dan *wishlist* game.
 
 - **Bank Ide Gila & Parodi Meme Hero HOK (`references/meme_and_hero_comedy_bank.md`):** Protokol **Auto-Pitch 3 Opsi Ide** (Event Cuan / Hype-Lore / Ide Gila) otomatis saat kreator setor gameplay/CG + formula parodi 10+ hero ikonik (mis. **Daji Hantu Semak Mata Merah "Haaaaa!"**, Nezha Kurir COD, Kui Tarik Buff, Lam CG vs Realita Rank) yang **100% aman hak cipta** (dubbing suara asli SYAEFUR + efek mata merah glow + chibi, bebas klaim kartun TV).
 - **SOP Riset HOK China (`王者荣耀`) & Advance Server (`体验服`) (`references/hok_cn_and_advance_server.md`):** Kamus pencarian Mandarin (Hanzi), hierarki sumber resmi CN (`pvp.qq.com`, `@王者荣耀`) & Global, tabel mapping 23+ nama hero CN↔Global, serta aturan disclaimer wajib anti-hoaks.
@@ -13,7 +18,8 @@ Paket skill & playbook produksi konten Honor of Kings (HOK) terverifikasi untuk 
 
 ## Struktur Paket
 
-- `SKILL.md` — Master instruction v2.1 (alur 3 tahap + Auto-Pitch 3 opsi, mode otomatis, Dual-Engine, QA pre-publish).
+- `SKILL.md` — Master instruction v2.2 (Triple-Engine, alur 3 tahap + Auto-Pitch 3 opsi, mode otomatis, QA pre-publish).
+- `references/roblox_3d_and_junkyard_devlog.md` — Mesin ke-3: Animasi 3D Roblox / Blender 4.4 headless + Devlog & 12 seri konten `JUNKYARD HEROES / Planet Rakes`.
 - `references/meme_and_hero_comedy_bank.md` — Auto-Pitch 3 ide + bank formula parodi meme per hero HOK (100% aman hak cipta).
 - `references/hok_cn_and_advance_server.md` — SOP riset HOK China (`王者荣耀`) & Advance Server (`体验服`) + kamus Hanzi + mapping hero CN↔Global.
 - `references/premiere_mcp_playbook.md` — Panduan engineering Adobe Premiere Pro 2021 MCP, V3 gentle vocal leveling, & V3 subtitle kinetik 30fps zero-delay.
@@ -44,6 +50,10 @@ HOK IDE GILA: Daji — buatkan konsep parodi hantu mata merah semak-semak (100% 
 
 ```text
 HOK CN: Cek update hero/skin terbaru di Honor of Kings China (王者荣耀) & Advance Server (体验服), kasih fakta + disclaimer Global + script review cepat.
+```
+
+```text
+DEVLOG 3D: Gattai 5 Salvage Rex — render kamera sinematik 9:16 dari aset .blend asli D:\junkyard (read-only), tulis script devlog #01, dan rakit di Premiere MCP V3.
 ```
 
 ```text
